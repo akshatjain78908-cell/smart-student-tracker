@@ -1,0 +1,7 @@
+# Compiled programs
+student
+student.exe
+*.o
+
+# Runtime student data (created by the program)
+students.dat
